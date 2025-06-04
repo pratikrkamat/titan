@@ -1,6 +1,6 @@
 starun had many moons
-mimsa
+miuss
 ruya
 sonam
-kiytr
-
+pratoik 
+patrav
